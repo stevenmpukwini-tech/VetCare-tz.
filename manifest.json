@@ -1,7 +1,7 @@
 {
   "name": "VetCare TZ - Kumbukumbu za Mifugo",
   "short_name": "VetCare TZ",
-  "description": "Mfumo wa kumbukumbu za wateja, matibabu, chanjo, dawa, na vikumbusho vya marudio kwa daktari wa mifugo.",
+  "description": "Mfumo wa wateja, daftari la matibabu, chanjo, madeni, na vikumbusho vya marudio.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -10,14 +10,14 @@
   "theme_color": "#0f766e",
   "icons": [
     {
-      "src": "icon-192.png",
-      "sizes": "192x192",
+      "src": "vetcare-icon.png",
+      "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-512.png",
-      "sizes": "512x512",
+      "src": "vetcare-icon.png",
+      "sizes": "1024x1024",
       "type": "image/png",
       "purpose": "any"
     }

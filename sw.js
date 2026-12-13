@@ -1,8 +1,9 @@
-const CACHE_NAME = 'vetcare-tz-v1';
+const CACHE_NAME = 'vetcare-tz-v2';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
-  './manifest.json'
+  './manifest.json',
+  './1797133217154.jpg'
 ];
 
 self.addEventListener('install', (event) => {
